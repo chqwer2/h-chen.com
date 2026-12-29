@@ -148,3 +148,7 @@ unet_cache/2.jpg
 
 #*.jpg
 *.swp
+
+# Homepage icons
+!assets/img/tl/*.png
+!assets/img/kaggle/*.png
