@@ -6,7 +6,7 @@
 <meta property="og:url" content="https://h-chen.com/"><meta property="og:image" content="https://h-chen.com/assets/img/thumb/hao.jpg">
 <link rel="icon" href="assets/img/favicon.ico">
 <style>:root{color-scheme:dark;--bg:#17181a;--fg:#c9cbcf;--hi:#f3f3f1;--mu:#94979d;--ln:#55585e;--ac:#ff9447;--aw:#ffc46b;--box:#222427;--tag:#ff9447;--tagfg:#17181a}
-:root.light{color-scheme:light;--bg:#fff;--fg:#222;--hi:#111;--mu:#666;--ln:#bbb;--ac:#b84a00;--aw:#a66400;--box:#fbf3ec;--tag:#b84a00;--tagfg:#fff}
+:root.light{color-scheme:light;--bg:#fff;--fg:#222;--hi:#111;--mu:#666;--ln:#bbb;--ac:#1a5fb4;--aw:#a66400;--box:#eef4fb;--tag:#1a5fb4;--tagfg:#fff}
 
 *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.62 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 main{max-width:860px;margin:0 auto;padding:44px 24px 40px} p{margin:0}
@@ -14,10 +14,10 @@ a{color:var(--ac);text-decoration:none} a:hover{text-decoration:underline}
 h1,h2{font-family:Charter,"Iowan Old Style","Source Serif 4",Georgia,serif;font-weight:600;color:var(--hi)}
 h1{font-size:32px;line-height:1.2;margin:0 0 2px} h2{font-size:21px;margin:36px 0 12px}
 .top{display:flex;gap:40px;align-items:flex-start} .top>div{flex:1} .top p{margin:0 0 11px} .top .sub{color:var(--mu);margin-bottom:14px}
-.top img{width:176px;height:176px;object-fit:cover;border-radius:50%;flex:none;margin-top:6px}
+.top img{width:190px;height:190px;object-fit:cover;border-radius:50%;flex:none;margin-top:6px}
 nav a{white-space:nowrap} i{font-style:normal;color:var(--ln);margin:0 4px}
 .open{background:var(--box);border-left:3px solid var(--ac);padding:9px 14px;margin-top:20px}
-.news{display:flex;gap:18px;margin:0 0 5px} .news time{width:66px;flex:none;color:var(--mu)}
+.news{display:flex;gap:18px;margin:0 0 5px} .news time{width:80px;white-space:nowrap;flex:none;color:var(--mu)}
 .pubhead{display:flex;align-items:baseline;gap:14px;margin:36px 0 14px} .pubhead h2{margin:0} .pubhead small{color:var(--mu);font-size:13px}
 .pubhead span{margin-left:auto} button{font:inherit;font-size:14px;background:none;border:0;padding:2px 0;margin-left:14px;color:var(--ac);cursor:pointer} button[aria-pressed=true]{color:var(--hi);font-weight:600;border-bottom:2px solid var(--ac)}
 .pub{display:flex;gap:22px;margin:0 0 22px} .pub img{width:172px;height:108px;object-fit:contain;flex:none;background:#fff;border-radius:5px;padding:5px} .pub p{font-size:14px;line-height:1.55}
@@ -27,11 +27,11 @@ h3{font-size:15px;line-height:1.4;margin:0 0 1px} h3 a,.t{color:var(--hi);font-w
 .row{display:flex;justify-content:space-between;gap:24px;margin:0 0 7px} .row b{font-weight:600} .row time{color:var(--mu);white-space:nowrap} .row .venue{color:var(--mu)}
 footer{margin-top:40px;color:var(--mu);font-size:13px}
 @media(max-width:640px){main{padding-top:28px}.top{flex-direction:column-reverse;gap:16px}.top img{width:130px;height:130px}.pub{gap:14px}.pub img{width:104px;height:74px}.pubhead{flex-wrap:wrap}.pubhead span{margin-left:0}.pubhead button{margin:0 14px 0 0}}
-.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--box)} .bar>div{max-width:860px;margin:auto;padding:11px 24px;display:flex;justify-content:flex-end;gap:22px;font-size:14px} .bar a{color:var(--fg)} .bar a:hover{color:var(--ac);text-decoration:none} .bar button{margin:0;padding:0;color:var(--fg)}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--box)} .bar>div{max-width:860px;margin:auto;padding:11px 24px;display:flex;justify-content:flex-end;gap:22px;font-size:14px} .bar a{color:var(--fg)} .bar a:hover{color:var(--ac);text-decoration:none} .bar button{margin:0;padding:0;color:var(--mu)} .bar button[aria-pressed=true]{color:var(--ac);border:0} .sw{white-space:nowrap}
 h2{scroll-margin-top:60px} a:focus-visible,button:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
 @media(max-width:640px){.bar>div{justify-content:flex-start;gap:16px}}
-</style><script>try{if(localStorage.theme==='light')document.documentElement.classList.add('light')}catch(e){}</script></head><body><div class="bar"><div><a href="#news">News</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="assets/pdf/HaoChen_Resume.pdf">Resume</a><button type="button" id="theme">Light</button></div></div><main>
-<header class="top"><div><h1>Hao Chen</h1><p class="sub">PhD student, University of Cambridge</p>
+</style><script>try{if(localStorage.theme==='light')document.documentElement.classList.add('light')}catch(e){}</script></head><body><div class="bar"><div><a href="#news">News</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="assets/pdf/HaoChen_Resume.pdf">Resume</a><span class="sw"><button type="button" id="light" aria-pressed="false">Light</button><i>/</i><button type="button" id="dark" aria-pressed="true">Dark</button></span></div></div><main>
+<header class="top"><div><h1>Hao Chen</h1><p class="sub">PhD student, University of Cambridge<br>DAMTP &amp; Department of Clinical Neurosciences</p>
 <p>I believe visual models will move from generating realistic frames to <b>predicting how the world changes</b>: what happens next in a scene, or how a disease will progress in a patient. I want to build <b>visual world models</b> that learn these dynamics from long, multimodal video and medical scans.</p>
 <p>I am supervised by <a href="https://www.damtp.cam.ac.uk/person/cbs31">Prof. Carola-Bibiane Schönlieb</a> and <a href="https://www.maths.cam.ac.uk/person/cl647">Prof. Chao Li</a>, and I am visiting <a href="https://www.zongweiz.com/">Prof. Zongwei Zhou</a> at Johns Hopkins University. Before Cambridge, I worked with <a href="https://jianbojiao.com">Prof. Jianbo Jiao</a> at the University of Birmingham.</p>
 <nav><a href="mailto:hc666@cam.ac.uk">hc666@cam.ac.uk</a> <i>/</i> <a href="https://scholar.google.com/citations?user=9vZuu1QAAAAJ">Google Scholar</a> <i>/</i> <a href="assets/pdf/HaoChen_Resume.pdf">Resume</a> <i>/</i> <a href="https://www.kaggle.com/calvchen">Kaggle</a> <i>/</i> <a href="https://www.linkedin.com/in/hao-chen-cs/">LinkedIn</a></nav>
@@ -95,6 +95,7 @@ h2{scroll-margin-top:60px} a:focus-visible,button:focus-visible{outline:2px soli
 const h=document.documentElement,s=document.getElementById('sel'),a=document.getElementById('all');h.classList.add('js');
 function show(x){h.classList.toggle('all',x);a.setAttribute('aria-pressed',x);s.setAttribute('aria-pressed',!x)}
 s.onclick=()=>show(false);a.onclick=()=>show(true);
-const b=document.getElementById('theme'),lab=()=>{b.textContent=h.classList.contains('light')?'Dark':'Light'};lab();
-b.onclick=()=>{h.classList.toggle('light');lab();try{localStorage.theme=h.classList.contains('light')?'light':'dark'}catch(e){}};
+const L=document.getElementById('light'),D=document.getElementById('dark');
+function theme(x,save){h.classList.toggle('light',x);L.setAttribute('aria-pressed',x);D.setAttribute('aria-pressed',!x);if(save)try{localStorage.theme=x?'light':'dark'}catch(e){}}
+theme(h.classList.contains('light'));L.onclick=()=>theme(true,1);D.onclick=()=>theme(false,1);
 </script></body></html>
