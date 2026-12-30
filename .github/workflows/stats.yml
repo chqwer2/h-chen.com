@@ -1,0 +1,15 @@
+name: visitor stats
+on:
+  push:
+    branches: [visitor-stats]
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 fetch.py
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFARE }}
