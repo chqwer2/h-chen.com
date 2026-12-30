@@ -11,13 +11,7 @@ def call(path, body=None):
 def gql(q, v=None):
     return call('graphql', {'query': q, 'variables': v or {}})
 print('token set:', bool(T), '| token check:', (call('user/tokens/verify').get('result') or {}).get('status'), flush=True)
-r = call('accounts')
-ids = [a['id'] for a in r.get('result') or []]
-if not ids:
-    r = gql('{viewer{accounts{accountTag}}}')
-    ids = [a['accountTag'] for a in (((r.get('data') or {}).get('viewer') or {}).get('accounts') or [])]
-for i in ids: print('::add-mask::' + i, flush=True)
-print('accounts:', len(ids), '' if ids else r.get('errors'))
+ids = [os.environ['CF_ACCOUNT'].strip()]
 now = dt.datetime.now(dt.timezone.utc); f = '%Y-%m-%dT%H:%M:%SZ'
 Q = '''query($a:string!,$s:Time!,$e:Time!){viewer{accounts(filter:{accountTag:$a}){
  c:rumPageloadEventsAdaptiveGroups(limit:500,filter:{datetime_geq:$s,datetime_leq:$e}){count sum{visits} dimensions{countryName requestHost}}}}}'''
