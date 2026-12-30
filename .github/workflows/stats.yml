@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python3 probe.py; python3 fetch.py
+      - run: python3 fetch.py
         env:
           CF_TOKEN: ${{ secrets.CLOUDFARE }}
           CF_ACCOUNT: ${{ secrets.CF_ACCOUNT_ID }}
